@@ -1,0 +1,6 @@
+1, HNI Corporation, Bunk Bed,80, $400                                                                              
+2, HNI CorporationHaworth Inc., Twin Bed,80, $600                                                                              
+3, Achham furniture, Sleeper Sofa,80, $200                                                                              
+4, Kimball International Inc., Corner sofa,100, $350                                                                              
+5, Kohler Co., Armchair,84, $150                                                                              
+6, Masco Corporation, Desk chair,1029, $100                                                                             
